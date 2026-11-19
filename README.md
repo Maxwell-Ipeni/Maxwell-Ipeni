@@ -4,7 +4,7 @@
  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Software+Engineer" alt="Typing SVG" />
 </div>
 
----
+---,,,,
 
 Creating solutions to everyday business problems
 Building scalable, maintainable web systems
